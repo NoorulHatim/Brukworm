@@ -1,0 +1,188 @@
+import { MainGenre, SubgenreDefinition } from '../types';
+
+export const SUBGENRES_BY_CATEGORY: Record<MainGenre, SubgenreDefinition[]> = {
+  'Literary & Contemporary Fiction': [
+    {
+      id: 'heartwarming-character',
+      name: 'Heartwarming Character-Driven',
+      description: 'Endearing, eccentric protagonists and touching journeys of human connection.',
+      exemplar: 'e.g. A Man Called Ove, Eleanor Oliphant',
+      searchKeywords: 'heartwarming character fiction contemporary novel',
+    },
+    {
+      id: 'emotional-social-drama',
+      name: 'Emotional / Social Drama',
+      description: 'Deep psychological stakes, intense family secrets, and societal reflections.',
+      exemplar: 'e.g. The Kite Runner, Little Fires Everywhere',
+      searchKeywords: 'literary fiction family drama psychological emotional',
+    },
+    {
+      id: 'creative-contemporary',
+      name: 'Modern Life & Creative Passion',
+      description: 'Friendships spanning decades, artistic ambition, video games, and modern love.',
+      exemplar: 'e.g. Tomorrow, and Tomorrow, and Tomorrow',
+      searchKeywords: 'contemporary fiction friendship art creativity modern life',
+    },
+  ],
+  'Historical Fiction': [
+    {
+      id: 'cultural-family-sagas',
+      name: 'Cultural & Family Sagas',
+      description: 'Sweeping intergenerational chronicles across changing countries and eras.',
+      exemplar: 'e.g. Pachinko, The Kite Runner',
+      searchKeywords: 'historical fiction family saga generational epic',
+    },
+    {
+      id: 'wartime-drama',
+      name: 'Wartime & Resistance Drama',
+      description: 'Courage, sacrifice, and survival during WWII and historical conflicts.',
+      exemplar: 'e.g. The Nightingale, All the Light We Cannot See',
+      searchKeywords: 'historical fiction world war resistance courage',
+    },
+    {
+      id: 'hollywood-glamour-eras',
+      name: 'Mid-Century & Vintage Iconography',
+      description: 'Old Hollywood secrets, vintage high society, and hidden glamour.',
+      exemplar: 'e.g. The Seven Husbands of Evelyn Hugo',
+      searchKeywords: 'historical fiction vintage hollywood glamour mid century',
+    },
+  ],
+  'Romance': [
+    {
+      id: 'rom-com-banter',
+      name: 'Rom-Com & Witty Banter',
+      description: 'Sparky dialogue, humorous misunderstandings, and swoon-worthy chemistry.',
+      exemplar: 'e.g. Book Lovers, The Love Hypothesis',
+      searchKeywords: 'romantic comedy witty banter fake dating contemporary romance',
+    },
+    {
+      id: 'dark-brooding-romance',
+      name: 'Dark & High-Stakes Romance',
+      description: 'Morally complex love interests, forbidden tension, and obsessive passion.',
+      exemplar: 'e.g. Haunting Adeline, Twisted Love',
+      searchKeywords: 'dark romance enemies to lovers forbidden passion',
+    },
+    {
+      id: 'enemies-to-lovers',
+      name: 'Enemies to Lovers & Slow Burn',
+      description: 'Rivals who despise each other until lingering tension turns to fierce devotion.',
+      exemplar: 'e.g. The Hating Game, People We Meet on Vacation',
+      searchKeywords: 'enemies to lovers slow burn romance rivalry',
+    },
+  ],
+  'Fantasy & Sci-Fi': [
+    {
+      id: 'dragon-war-academy',
+      name: 'Dragon & War Academy Fantasy',
+      description: 'Deadly trials, bonded magical beasts, rebellion, and high-octane battle magic.',
+      exemplar: 'e.g. Fourth Wing, Eragon',
+      searchKeywords: 'fantasy dragons war academy magic trials',
+    },
+    {
+      id: 'space-epic-hard-scifi',
+      name: 'Deep Space Survival & Sci-Fi',
+      description: 'Scientific ingenuity, planetary colonization, alien ecosystems, and cosmic scale.',
+      exemplar: 'e.g. Project Hail Mary, Dune, The Martian',
+      searchKeywords: 'science fiction space survival astronaut planetary exploration',
+    },
+    {
+      id: 'cozy-whimsical-fantasy',
+      name: 'Cozy & Whimsical Fantasy',
+      description: 'Low-stakes magical coffee shops, found families, bakery charms, and gentle adventures.',
+      exemplar: 'e.g. Legends & Lattes, The House in the Cerulean Sea',
+      searchKeywords: 'cozy fantasy wholesome magic found family whimsical',
+    },
+  ],
+  'Thriller & Mystery': [
+    {
+      id: 'psychological-mind-games',
+      name: 'Psychological & Unreliable Narrators',
+      description: 'Gaslighting, fractured memories, dark domestic secrets, and dizzying plot twists.',
+      exemplar: 'e.g. The Silent Patient, Gone Girl',
+      searchKeywords: 'psychological thriller domestic suspense unreliable narrator twist',
+    },
+    {
+      id: 'whodunit-investigation',
+      name: 'Whodunit & Cozy Murder Mystery',
+      description: 'Amateur sleuths, eccentric suspects, locked-room puzzles, and quaint detective work.',
+      exemplar: 'e.g. The Thursday Murder Club, Knives Out',
+      searchKeywords: 'murder mystery whodunit detective locked room investigation',
+    },
+    {
+      id: 'dark-academia-thriller',
+      name: 'Dark Academia & Secret Societies',
+      description: 'Ivy League rituals, obsessive scholars, ancient secrets, and classical intrigue.',
+      exemplar: 'e.g. The Secret History, If We Were Villains',
+      searchKeywords: 'dark academia university secret society mystery classical',
+    },
+  ],
+  'Young Adult': [
+    {
+      id: 'ya-magical-heists',
+      name: 'Magical Heists & Found Family',
+      description: 'Cunning thieves, impossible jobs in gritty fantasy cities, and unbreakable crew loyalty.',
+      exemplar: 'e.g. Six of Crows, The Gilded Wolves',
+      searchKeywords: 'young adult fantasy heist found family crew criminal',
+    },
+    {
+      id: 'ya-contemporary-romance',
+      name: 'Coming-of-Age & Summer Romance',
+      description: 'First loves, emotional road trips, high school friendships, and self-discovery.',
+      exemplar: 'e.g. Better Than the Movies, To All the Boys',
+      searchKeywords: 'young adult contemporary romance coming of age high school',
+    },
+    {
+      id: 'ya-dystopian-trials',
+      name: 'Dystopian Arenas & Survival',
+      description: 'Rebellions against oppressive regimes, deadly tournaments, and fierce heroines.',
+      exemplar: 'e.g. The Hunger Games, Divergent',
+      searchKeywords: 'young adult dystopian survival rebellion arena tournament',
+    },
+  ],
+  'Horror': [
+    {
+      id: 'gothic-haunted-estates',
+      name: 'Gothic Estates & Creeping Dread',
+      description: 'Decaying manors, ancestral curses, isolated aristocrats, and atmospheric terror.',
+      exemplar: 'e.g. Mexican Gothic, The Haunting of Hill House',
+      searchKeywords: 'gothic horror haunted house atmospheric creeping dread',
+    },
+    {
+      id: 'fungal-body-horror',
+      name: 'Cosmic & Folk Horror',
+      description: 'Ancient rituals in isolated woods, surreal biological transformations, and dread.',
+      exemplar: 'e.g. What Moves the Dead, Annihilation',
+      searchKeywords: 'folk horror cosmic horror psychological terror wilderness',
+    },
+    {
+      id: 'modern-slasher-supernatural',
+      name: 'Supernatural Suspense & Cryptids',
+      description: 'Unsettling small town secrets, cursed relics, and relentless supernatural stalkers.',
+      exemplar: 'e.g. Stephen King novels, House of Leaves',
+      searchKeywords: 'supernatural horror occult small town nightmare suspense',
+    },
+  ],
+  'Non-Fiction & Biography': [
+    {
+      id: 'inspirational-memoir',
+      name: 'Resilient Memoirs & Personal Triumphs',
+      description: 'Incredible true stories of overcoming adversity, finding identity, and survival.',
+      exemplar: 'e.g. Educated, I\'m Glad My Mom Died, Born a Crime',
+      searchKeywords: 'biography memoir inspirational true story personal growth',
+    },
+    {
+      id: 'habits-mindset-psychology',
+      name: 'Behavioral Psychology & Mastery',
+      description: 'Actionable frameworks for habit formation, deep work, focus, and human behavior.',
+      exemplar: 'e.g. Atomic Habits, Thinking Fast and Slow',
+      searchKeywords: 'psychology self help habits productivity personal development',
+    },
+    {
+      id: 'narrative-journalism',
+      name: 'Narrative Journalism & True History',
+      description: 'Thoroughly researched true crime, scientific discoveries, and gripping historical deep-dives.',
+      exemplar: 'e.g. Sapiens, The Wager, Killers of the Flower Moon',
+      searchKeywords: 'narrative nonfiction history investigative journalism science',
+    },
+  ],
+};

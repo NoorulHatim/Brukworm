@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Lora', Georgia, 'Times New Roman', serif;
+    color: #2D2520;
+    background-color: #F7F4EE;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-serif {
+    font-family: 'Playfair Display', Georgia, Cambria, 'Times New Roman', serif;
+  }
+
+  .font-sans-ui {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Warm Parchment Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EFEBE1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D5CBB9;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B8A892;
+}
+
+/* Bookish card texture & soft shadows */
+.book-shadow {
+  box-shadow: 0 4px 20px -2px rgba(60, 45, 30, 0.08), 0 2px 6px -1px rgba(60, 45, 30, 0.04);
+}
+
+.book-shadow-hover:hover {
+  box-shadow: 0 12px 28px -4px rgba(60, 45, 30, 0.14), 0 4px 10px -2px rgba(60, 45, 30, 0.06);
+}
+
+.book-spine-effect {
+  box-shadow: inset 4px 0 8px -2px rgba(0, 0, 0, 0.2), 0 6px 16px rgba(45, 35, 25, 0.12);
+}

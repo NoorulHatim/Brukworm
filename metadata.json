@@ -1,0 +1,8 @@
+{
+  "name": "Brukworm — The Cozy Book Finder",
+  "description": "Discover your next beloved book with tailored recommendations, dynamic subgenre matching, and live Open Library discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
